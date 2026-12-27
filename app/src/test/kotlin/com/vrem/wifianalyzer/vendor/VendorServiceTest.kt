@@ -35,9 +35,9 @@ class VendorServiceTest {
     private val macAddress = "00:23:AB:8C:DF:10"
     private val vendorNameInvalid = "XXXXX"
     private val macAddressInvalid = "XX:XX:XX"
-    private val vendorSize = 19717
-    private val macsSize = 39575
-    private val macsCiscoSize = 1232
+    private val vendorSize = 19914
+    private val macsSize = 40790
+    private val macsCiscoSize = 1270
     private val filterVendor = "1394 "
     private val filterMac = "00:A0:2"
     private val expectedVendorName1 = "1394 TRADE ASSOCIATION"
@@ -45,7 +45,7 @@ class VendorServiceTest {
     private val expectedVendorName3 = "1394 PRINTER WORKING GROUP"
     private val expectedMac1 = "00:00:0C"
     private val expectedMac2 = "FC:FB:FB"
-    private val expectedMac3 = "2C:86:D2"
+    private val expectedMac3 = "34:54:EF"
 
     private val currentLocale = Locale.getDefault()
     private val mainActivity = RobolectricUtil.INSTANCE.mainActivity
