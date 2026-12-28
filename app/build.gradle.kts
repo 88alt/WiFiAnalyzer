@@ -1,6 +1,6 @@
 /*
  * WiFiAnalyzer
- * Copyright (C) 2015 - 2026 VREM Software Development <VREMSoftwareDevelopment@gmail.com>
+ * Copyright (C) 2015 - 2027 VREM Software Development <VREMSoftwareDevelopment@gmail.com>
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
@@ -30,7 +30,6 @@ plugins {
 dependencies {
     // Compile Build Dependencies
     implementation(libs.androidx.activity.compose)
-    implementation(libs.androidx.annotation)
     implementation(libs.androidx.appcompat)
     implementation(platform(libs.androidx.compose.bom))
     implementation(libs.androidx.compose.material3)
@@ -42,7 +41,6 @@ dependencies {
     implementation(libs.androidx.lifecycle.runtime.compose)
     implementation(libs.androidx.lifecycle.viewmodel.compose)
     implementation(libs.vico.compose)
-    implementation(libs.kotlin.stdlib)
     implementation(libs.kotlinx.coroutines.android)
     debugImplementation(libs.androidx.compose.ui.tooling)
     // Unit Test Dependencies
@@ -92,6 +90,12 @@ android {
 
     buildFeatures {
         compose = true
+    }
+
+    packaging {
+        resources {
+            excludes += "META-INF/androidx/**/LICENSE.txt"
+        }
     }
 
     buildTypes {
@@ -155,7 +159,7 @@ fun configureSigning() {
         val propertiesFile = file("androidkeystore.properties")
         if (propertiesFile.exists()) {
             val properties: Properties = readProperties(propertiesFile)
-            println(">>> Signing Config $properties")
+            println(">>> Signing Config ${propertiesFile.name}")
             android.signingConfigs.create("releaseConfig") {
                 keyAlias = properties["key_alias"].toString()
                 keyPassword = properties["key_password"].toString()

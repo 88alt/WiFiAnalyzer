@@ -1,6 +1,6 @@
 /*
  * WiFiAnalyzer
- * Copyright (C) 2015 - 2026 VREM Software Development <VREMSoftwareDevelopment@gmail.com>
+ * Copyright (C) 2015 - 2027 VREM Software Development <VREMSoftwareDevelopment@gmail.com>
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
@@ -262,7 +262,7 @@ fun AboutScreenPreview() {
         AboutInfo(
             "com.vrem.wifianalyzer",
             "4.0.1 - 73C (17-37) c4460f",
-            "Copyright © 2015 -2026",
+            "Copyright © 2015 - 2027",
             "Google - google - Pixel 9",
             wiFiChecks,
         )
